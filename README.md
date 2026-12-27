@@ -1,17 +1,30 @@
 <div align="center">
-  <h1 align="center">I Love to Code HTML Emails 📩 👨‍💻💌🛠️ 📬 </h1>
-  <h1 align="center">Thanks for coming to my github ! 🍺🍺🍺🍺🍺🍺</h1>
+  <h1 align="center">Hi 👋, I'm Vincin Christmas</h1>
+  <h2 align="center">I Love to Code HTML Emails 📩 👨‍💻💌🛠️ 📬 </h2>
+  <h2 align="center">Thanks for coming to my github ! 🍺🍺🍺🍺🍺🍺</h2>
 <img
-  src="https://raw.githubusercontent.com/VincinChristmas/VincinChristmas/main/vincin_html_email_developer_animated.gif"
+  src="HTML Email Developer GIF.gif"
   alt="Vincin Christmas - HTML Email Developer"
   width="700"
 >
 </div>
 
-<h1 align="center">Hi 👋, I'm Vincin Christmas</h1>
-<h3 align="center">A Web Content Editor from Chicago, IL</h3>
 
-<h4 align="center">Hi my name is Vincin Christmas I am a web content editor based out of Chicago IL. I've been a web content editor for about a year now. I am good at and fond of using HTML, CSS, and JavaScript, as well as some CMS systems such as Wordpress and Shopify. In my spare time, I code and do katas on Codewars, build websites, continue to upgrade my skills. Besides computer languages, I also study foreign languages. I am intermediate in Mandarin Chinese and am on beginner level in Spanish, both of which I study during my spare time </h4>
+<h3 align="center">HTML Email Developer & QA Specialist | Chicago, IL</h3>
+
+<h4 align="center">
+Hi, my name is Vincin Christmas. I am an HTML Email Developer and QA Specialist based in Chicago, IL.
+  
+I specialize in building responsive HTML email templates using HTML, CSS, and MJML.
+
+My experience includes building reusable HTML email components, developing mobile-friendly layouts, and performing email quality assurance to help ensure consistent rendering across different email clients and devices. 
+
+In addition to email development, I have experience working with Email Service Providers (ESPs) such as ConvertKit, translating Figma designs into HTML email templates, and working with WordPress.
+
+I'm passionate about continuously improving my coding skills, building projects, and solving programming challenges on Codewars. 
+
+Outside of coding, I enjoy studying foreign languages, particularly Mandarin Chinese, which I've been learning for several years.
+</h4>
 
 <hr>
 
@@ -22,13 +35,27 @@
   <br>
   <div align="center">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="60" height="60"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="60" height="60"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-plain.svg" alt="javascript" width="60" height="60"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/php/php-plain.svg" alt="php" width="60" height="60"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/wordpress/wordpress-plain-wordmark.svg" alt="wordpress" width="60" height="60"/>
-    <img src="https://www.svgrepo.com/show/303503/shopify-logo.svg" alt="shopify" width="60" height="60"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/photoshop/photoshop-original.svg" alt="photoshop" width="60" height="60"/>
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="60" height="60"/> 
+
+<!-- CSS3 -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="60" height="60"/>
+
+<!-- MJML -->
+<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/mjml/default.svg" alt="mjml" width="60" height="60"/>
+
+<!-- Kit (ConvertKit) -->
+<img src="https://cdn.simpleicons.org/convertkit/44B1FF" alt="Kit (ConvertKit)" width="60" height="60"/>
+
+<!-- Figma -->
+<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="60" height="60"/>
+
+<!-- JavaScript -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-plain.svg" alt="javascript" width="60" height="60"/>
+
+<!-- PHP -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/php/php-plain.svg" alt="php" width="60" height="60"/>
+
+<!-- WordPress -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/wordpress/wordpress-plain-wordmark.svg" alt="wordpress" width="60" height="60"/>
   </div>
 </div>
 
