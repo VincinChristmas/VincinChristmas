@@ -1,8 +1,11 @@
 <div align="center">
-  <h1 align="center">I Love to Code</h1>
+  <h1 align="center">I Love to Code HTML Emails 📩 👨‍💻💌🛠️ 📬 </h1>
   <h1 align="center">Thanks for coming to my github ! 🍺🍺🍺🍺🍺🍺</h1>
- 
-![My GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHd4N3VkeGpzcGg0bW15czJvaTByMDM5ZWhxZ2F1eHF4dXJ2YzM2ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/oOW5zSHFAfojM21cjD/giphy.gif)
+<img
+  src="https://raw.githubusercontent.com/VincinChristmas/VincinChristmas/main/vincin_html_email_developer_animated.gif"
+  alt="Vincin Christmas - HTML Email Developer"
+  width="700"
+>
 </div>
 
 <h1 align="center">Hi 👋, I'm Vincin Christmas</h1>
