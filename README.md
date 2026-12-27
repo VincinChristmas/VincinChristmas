@@ -172,7 +172,7 @@ client compatibility.</p>
   <a href="https://www.linkedin.com/in/vincinchristmas/" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/javascript_made_me_rich/?hl=en" target="blank">
+  <a href="https://www.instagram.com/hand_coded_html_emails?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
 </p>
@@ -180,30 +180,30 @@ client compatibility.</p>
 <hr>
 
 <!-- STATS -->
-<div align="center" style="margin: 40px 0;">
+<div align="center">
 
-  <h2 align="center">Stats</h2>
-  <h6 style="color:red">These stats are only for public repos it don't show private stats on projects for previous employers and clients.</h6>
+  <h2 align="center">GitHub Activity</h2>
 
-  <p>
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=VincinChristmas&show_icons=true&locale=en&layout=compact" alt="Top Languages" style="max-width: 100%; height: auto;" />
+  <p align="center">
+    These statistics reflect my public GitHub activity.
+    Private projects and client work are not represented here.
   </p>
 
-  <p>
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=VincinChristmas&show_icons=true&locale=en" alt="GitHub Stats" style="max-width: 100%; height: auto;" />
+  <p align="center">
+    <img
+      src="https://streak-stats.demolab.com/?user=VincinChristmas"
+      alt="Vincin Christmas GitHub Contribution Streak"
+      width="500">
   </p>
 
-  <p>
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=VincinChristmas&" alt="GitHub Streak" style="max-width: 100%; height: auto;" />
-  </p>
 </div>
 
 <br>
 
-> If we pull together and commit ourselves, then we can push through anything.
+<hr>
 
-— Mona the Octocat
-
-
-
-
+<p align="center">
+  <em>If we pull together and commit ourselves, then we can push through anything.</em>
+  <br>
+  — Mona the Octocat
+</p>
