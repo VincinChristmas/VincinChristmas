@@ -43,7 +43,7 @@ Outside of coding, I enjoy studying foreign languages, particularly Mandarin Chi
 <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/mjml/default.svg" alt="mjml" width="60" height="60"/>
 
 <!-- Kit (ConvertKit) -->
-<img src="https://cdn.simpleicons.org/convertkit/44B1FF" alt="Kit (ConvertKit)" width="60" height="60"/>
+<img src="kit-logo-soft-black-on-blue.jpg" alt="Kit (ConvertKit)" width="60" height="60"/>
 
 <!-- Figma -->
 <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="60" height="60"/>
@@ -69,10 +69,10 @@ Outside of coding, I enjoy studying foreign languages, particularly Mandarin Chi
 
   <!-- Project 1 -->
   <div style="border: 1px solid #30363d; border-radius: 10px; padding: 15px; background: #0d1117;">
-    <h3 align="center">NASA API</h3>
+    <h3 align="center">Bolt Promotional Email</h3>
     <div align="center">  
-      <a href='https://vincinchristmas.github.io/astropod/' target="_blank">
-        <img src="https://media.licdn.com/dms/image/D5622AQEz5xw3sJo44w/feedshare-shrink_800/0/1713627283827?e=2147483647&v=beta&t=Xsy93105Tr6dQCUGsIbrcRPDG0rpbY6YbW5KDCLwTPA" alt="NASA API project" style="max-width: 100%; height: auto; border-radius: 5px;" />
+      <a href='https://vincinchristmas.github.io/Bolt-Promotional-Email/' target="_blank">
+        <img src="https://userimg-assets.customeriomail.com/images/client-env-224051/01M0JYRBDYNR0RJDV1Y0GTMADF.png" alt="Bolt Promotional Email Logo" style="max-width: 100%; height: auto; border-radius: 5px;" />
       </a>
       <br><br>
       <p>
