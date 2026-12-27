@@ -72,19 +72,19 @@ Outside of coding, I enjoy studying foreign languages, particularly Mandarin Chi
     <h3 align="center">Bolt Promotional Email</h3>
     <div align="center">  
       <a href='https://vincinchristmas.github.io/Bolt-Promotional-Email/' target="_blank">
-        <img src="https://userimg-assets.customeriomail.com/images/client-env-224051/01M0JYRBDYNR0RJDV1Y0GTMADF.png" alt="Bolt Promotional Email Logo" style="max-width: 100%; height: auto; border-radius: 5px;" />
+        <img src="https://userimg-assets.customeriomail.com/images/client-env-224051/01M6H3S7G4N6CMMCT0RJFMQ19B.jpg" alt="Bolt Promotional Email Logo" width="700" />
       </a>
       <br><br>
       <p>
-        <a href="https://github.com/VincinChristmas/astropod" target="_blank">
+        <a href="https://github.com/VincinChristmas/Bolt-Promotional-Email/blob/main/index.html" target="_blank">
           <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
         </a>  
-        <a href="https://vincinchristmas.github.io/astropod/" target="_blank">
+        <a href="https://vincinchristmas.github.io/Bolt-Promotional-Email/" target="_blank">
           <img src="https://img.shields.io/badge/Live-lightgrey?style=for-the-badge&color=0892d0"/>
         </a>
       </p>
-      <p><strong>HTML, CSS, Javascript</strong></p>
-      <p>Built with HTML, CSS, and JavaScript. Uses Fetch API to get a photo from NASA every day</p>
+      <p><strong>HTML | Inline CSS | Email Development</strong></p>
+      <p>Developed a promotional HTML email inspired by Bolt, using HTML and inline CSS to recreate the original design and structure</p>
     </div>
   </div>
 
@@ -104,50 +104,57 @@ Outside of coding, I enjoy studying foreign languages, particularly Mandarin Chi
           <img src="https://img.shields.io/badge/Live-lightgrey?style=for-the-badge&color=0892d0"/>
         </a>	
       </p>
-      <p><strong>HTML, CSS, Javascript</strong></p>
-      <p>Landing page for curly fries. Has an email box modal</p>
+      <p><strong>HTML | CSS | JavaScript | Email Signup Modal</strong></p>
+<p>Built a promotional landing page using HTML, CSS, and JavaScript, including an interactive email signup modal.</p>
     </div>
   </div>
 
   <!-- Project 3 -->
-  <div style="border: 1px solid #30363d; border-radius: 10px; padding: 15px; background: #0d1117;">
-    <h3 align="center">Muji Shopify</h3>
+<!-- Project 3 -->
+<div style="border: 1px solid #30363d; border-radius: 10px; padding: 15px; background: #0d1117;">
+    <h3 align="center">My HBO Newletter HTML Email</h3>
     <div align="center">  
-      <a href='https://dreamsandthemes.myshopify.com/' target="_blank">
-        <img src="https://vincinchristmas.netlify.app/images/muji.png" alt="Muji Shopify project" style="max-width: 100%; height: auto; border-radius: 5px;" />
+      <a href='https://vincinchristmas.github.io/My-HBO-Newsletter-HTML-Email/' target="_blank">
+        <img src="https://client-data.knak.io/production/email_assets/6424382ebf661/NpAIaqjbHBBBW0Y4eBMmvzj9uuAbyrr7dotfoaT5.png?utm_source=email:6a970e06bd2c5" alt="Zuora&#39;s Subscribed Weekly Newsletter - We subscribe to modern business)" width="700" />
       </a>
       <br><br>
       <p>
-        <a href="https://vincinchristmas.netlify.app/" target="_blank">
+        <a href="https://github.com/VincinChristmas/My-HBO-Newsletter-HTML-Email/blob/main/index.html" target="_blank">
           <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
         </a>  
-        <a href="https://dreamsandthemes.myshopify.com/" target="_blank">
+        <a href="https://vincinchristmas.github.io/My-HBO-Newsletter-HTML-Email/" target="_blank">
           <img src="https://img.shields.io/badge/Live-lightgrey?style=for-the-badge&color=0892d0"/>
         </a>
       </p>
-      <p><strong>Built only using Shopify</strong></p>
-      <p>Clothing store build on Shopify</p>
-    </div>
-  </div>
+      <p><strong>HTML | Inline CSS | Email Development</strong></p>
+      <p>Recreated an HTML newsletter inspired by an existing email design,
+      focusing on layout, typography, spacing, and visual consistency.</p>
 
+    
+  </div>
+  
   <!-- Project 4 -->
   <div style="border: 1px solid #30363d; border-radius: 10px; padding: 15px; background: #0d1117;">
-    <h3 align="center">Wordpress Cellphone Store</h3>
+    <h3 align="center">Zillow Newsletter HTML Email</h3>
     <div align="center">  
-      <a href='https://huaweiphones0.wordpress.com/' target="_blank">
-        <img src="https://huaweiphones0.wordpress.com/wp-content/uploads/2024/09/mate-xt-ultimate-design-ksp-1.jpg" alt="Wordpress Cellphone Store project" style="max-width: 100%; height: auto; border-radius: 5px;" />
+      <a href='https://vincinchristmas.github.io/Zillow-Newsletter/' target="_blank">
+        <img src="https://delivery.digitallibrary.zillowgroup.com/public/SZ_BUZZ_Hero-GIF_0906_1200x800_gif_Original.gif" alt="Zillow door ad" width="700" />
       </a>
       <br><br>
       <p>
-        <a href="https://huaweiphones0.wordpress.com/" target="_blank">
+        <a href="https://github.com/VincinChristmas/Zillow-Newsletter/blob/main/index.html" target="_blank">
           <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
         </a>  
-        <a href="https://huaweiphones0.wordpress.com/" target="_blank">
+        <a href="https://vincinchristmas.github.io/Zillow-Newsletter/" target="_blank">
           <img src="https://img.shields.io/badge/Live-lightgrey?style=for-the-badge&color=0892d0"/>
         </a>	
       </p>
-      <p><strong>Built only using wordpress</strong></p>
-      <p>Cell phone store built on Wordpress</p>
+      <p><strong>HTML | Inline CSS | Responsive Design | Outlook VML</strong></p>
+
+<p>Recreated a Zillow-inspired HTML newsletter using table-based layouts,
+inline CSS, and responsive design techniques. Implemented multi-column
+content sections and Outlook-compatible VML buttons to support email
+client compatibility.</p>
     </div>
   </div>
 
